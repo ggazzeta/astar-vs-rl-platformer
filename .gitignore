@@ -1,0 +1,5 @@
+*.md
+*.png
+__pycache__/
+.claude/
+tmpclaude-*
